@@ -9045,7 +9045,8 @@ deprecatedSince="23.9.0">
   <desc>interface address on which Admin HTTPS connector for MTA Auth should listen; if empty, binds to all interfaces</desc>
 </attr>
 
-<attr id="1909" name="zimbraImapDisplayMailFoldersOnly" type="boolean" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" requiresRestart="mailbox" since="8.7.0,9.0">
+<attr id="1909" name="zimbraImapDisplayMailFoldersOnly" type="boolean" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" requiresRestart="mailbox" since="8.7.0,9.0" deprecatedSince="26.12.0">
+  <deprecateDesc>IMAP always shows mail folders only</deprecateDesc>
   <globalConfigValue>TRUE</globalConfigValue>
   <desc>whether to display IMAP Mail folders only </desc>
 </attr>
