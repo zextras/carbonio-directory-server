@@ -1,5 +1,5 @@
 pkgname="carbonio-directory-server"
-pkgver="5.7.6"
+pkgver="5.7.7"
 pkgrel="1"
 pkgdesc="An open-source, community-driven email server"
 maintainer="Zextras <packages@zextras.com>"
