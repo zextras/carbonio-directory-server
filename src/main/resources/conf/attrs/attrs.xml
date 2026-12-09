@@ -3952,7 +3952,6 @@ TODO - add support for multi-line values in globalConfigValue and defaultCOSValu
   <globalConfigValue>MULTIAPPEND</globalConfigValue>
   <globalConfigValue>NAMESPACE</globalConfigValue>
   <globalConfigValue>QRESYNC</globalConfigValue>
-  <globalConfigValue>QUOTA</globalConfigValue>
   <globalConfigValue>RIGHTS=ektx</globalConfigValue>
   <globalConfigValue>SASL-IR</globalConfigValue>
   <globalConfigValue>SEARCHRES</globalConfigValue>
