@@ -4902,7 +4902,8 @@ TODO - add support for multi-line values in globalConfigValue and defaultCOSValu
   </desc>
 </attr>
 
-<attr id="1026" name="zimbraFreebusyPropagationRetryInterval" type="duration" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" since="5.0.17">
+<attr id="1026" name="zimbraFreebusyPropagationRetryInterval" type="duration" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" since="5.0.17" deprecatedSince="27.3.0">
+  <deprecateDesc>free/busy is no longer pushed to external providers</deprecateDesc>
   <globalConfigValue>1m</globalConfigValue>
   <desc>
       The interval to wait when the server encounters problems while 
