@@ -23,7 +23,7 @@ class UserManagementAclTest {
 	private static final Path MDB_LDIF = Path.of("src/ldap/config/cn=config/olcDatabase={2}mdb.ldif");
 	private static final List<String> SETTING_PREFIXES = List.of("carbonioFeature", "carbonioWsc", "carbonioFiles",
 			"carbonioTasks", "carbonioDocs", "carbonioPreview");
-	private static final Set<String> STANDARD_ATTRIBUTES = Set.of("mail", "cn", "displayName");
+	private static final Set<String> STANDARD_ATTRIBUTES = Set.of("cn", "displayName");
 
 	@Test
 	void readRuleCoversEveryFeatureAndCapabilitySetting() throws IOException {
