@@ -3952,7 +3952,6 @@ TODO - add support for multi-line values in globalConfigValue and defaultCOSValu
   <globalConfigValue>MULTIAPPEND</globalConfigValue>
   <globalConfigValue>NAMESPACE</globalConfigValue>
   <globalConfigValue>QRESYNC</globalConfigValue>
-  <globalConfigValue>QUOTA</globalConfigValue>
   <globalConfigValue>RIGHTS=ektx</globalConfigValue>
   <globalConfigValue>SASL-IR</globalConfigValue>
   <globalConfigValue>SEARCHRES</globalConfigValue>
@@ -4903,7 +4902,8 @@ TODO - add support for multi-line values in globalConfigValue and defaultCOSValu
   </desc>
 </attr>
 
-<attr id="1026" name="zimbraFreebusyPropagationRetryInterval" type="duration" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" since="5.0.17">
+<attr id="1026" name="zimbraFreebusyPropagationRetryInterval" type="duration" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" since="5.0.17" deprecatedSince="27.3.0">
+  <deprecateDesc>free/busy is no longer pushed to external providers</deprecateDesc>
   <globalConfigValue>1m</globalConfigValue>
   <desc>
       The interval to wait when the server encounters problems while 
@@ -9045,7 +9045,8 @@ deprecatedSince="23.9.0">
   <desc>interface address on which Admin HTTPS connector for MTA Auth should listen; if empty, binds to all interfaces</desc>
 </attr>
 
-<attr id="1909" name="zimbraImapDisplayMailFoldersOnly" type="boolean" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" requiresRestart="mailbox" since="8.7.0,9.0">
+<attr id="1909" name="zimbraImapDisplayMailFoldersOnly" type="boolean" cardinality="single" optionalIn="globalConfig,server" flags="serverInherited" requiresRestart="mailbox" since="8.7.0,9.0" deprecatedSince="27.3.0">
+  <deprecateDesc>IMAP always shows mail folders only</deprecateDesc>
   <globalConfigValue>TRUE</globalConfigValue>
   <desc>whether to display IMAP Mail folders only </desc>
 </attr>
