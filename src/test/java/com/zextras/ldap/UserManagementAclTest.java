@@ -50,13 +50,13 @@ class UserManagementAclTest {
 	}
 
 	@Test
-	void readRuleGrantsEphemeralBackendSettingsAndNotTheRetiredAuthTokenValidity() throws IOException {
+	void readRuleGrantsTheEphemeralBackendUrlAndNotTheSettingsUserManagementDoesNotRead() throws IOException {
 		Set<String> granted = grantedAttributes();
-		Assertions.assertTrue(granted.containsAll(
-				Set.of("zimbraEphemeralBackendURL", "zimbraSSDBResourcePoolSize", "zimbraSSDBResourcePoolTimeout")),
-				granted.toString());
-		Assertions.assertFalse(granted.contains("zimbraAuthTokenValidityValue"));
-		Assertions.assertFalse(granted.contains("zimbraAuthTokenValidityValueEnabled"));
+		Assertions.assertTrue(granted.contains("zimbraEphemeralBackendURL"), granted.toString());
+		for (String unread : List.of("zimbraSSDBResourcePoolSize", "zimbraSSDBResourcePoolTimeout",
+				"zimbraAuthTokenValidityValue", "zimbraAuthTokenValidityValueEnabled")) {
+			Assertions.assertFalse(granted.contains(unread), unread);
+		}
 	}
 
 	@Test
